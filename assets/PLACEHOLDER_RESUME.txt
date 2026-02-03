@@ -1,0 +1,29 @@
+# PLACEHOLDER FOR RESUME
+
+Please replace this file with your actual resume PDF.
+
+**File name:** resume.pdf
+**Location:** assets/resume.pdf
+
+The download button in the portfolio is configured to link to this file:
+`<a href="assets/resume.pdf" download>`
+
+---
+
+## Creating Your Resume PDF
+
+1. Export your resume as PDF from:
+   - Microsoft Word (File > Save As > PDF)
+   - Google Docs (File > Download > PDF)
+   - LaTeX/Overleaf (Compile and download)
+   - Canva (Download as PDF)
+
+2. Name the file: `resume.pdf`
+
+3. Place it in the `assets/` folder
+
+4. Test the download button on your portfolio
+
+---
+
+**Current status:** ⚠️ Placeholder file — Replace with actual resume

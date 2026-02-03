@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Trilok N - Information Science Engineer. Forged under pressure.">
+    <title>Trilok N — Forged Under Pressure</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Multiple canvas layers -->
+    <canvas id="particles-canvas"></canvas>
+    <canvas id="debris-canvas"></canvas>
+    <div id="grain-overlay"></div>
+    <div id="mouse-light"></div>
+
+    <!-- Section 1: HERO — EXPLOSIVE ENTRY -->
+    <section id="hero" class="section" data-section="hero">
+        <div class="light-sweep light-sweep-1"></div>
+        <div class="light-sweep light-sweep-2"></div>
+        <div class="light-sweep light-sweep-3"></div>
+        
+        <div class="geometric-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+            <div class="shape shape-4"></div>
+        </div>
+        
+        <div class="hero-content camera-shake">
+            <h1 class="name-slam">
+                <span class="name-char" data-char="T">T</span>
+                <span class="name-char" data-char="R">R</span>
+                <span class="name-char" data-char="I">I</span>
+                <span class="name-char" data-char="L">L</span>
+                <span class="name-char" data-char="O">O</span>
+                <span class="name-char" data-char="K">K</span>
+                <span class="name-space"> </span>
+                <span class="name-char" data-char="N">N</span>
+            </h1>
+            <p class="tagline-explosive">Forged Under Pressure</p>
+            <div class="scroll-indicator-pulse">↓ ENTER THE MACHINE ↓</div>
+        </div>
+    </section>
+
+    <!-- Section 2: THE DESCENT — CONSTANT MOTION -->
+    <section id="descent" class="section" data-section="descent">
+        <div class="parallax-walls">
+            <div class="wall wall-left" data-speed="0.3"></div>
+            <div class="wall wall-center" data-speed="0.5"></div>
+            <div class="wall wall-right" data-speed="0.7"></div>
+        </div>
+        
+        <div class="floating-geometry">
+            <div class="geo-cube rotate-slow"></div>
+            <div class="geo-pyramid rotate-medium"></div>
+            <div class="geo-ring rotate-fast"></div>
+        </div>
+        
+        <div class="pulsing-lights">
+            <div class="pulse-light pulse-1"></div>
+            <div class="pulse-light pulse-2"></div>
+            <div class="pulse-light pulse-3"></div>
+        </div>
+        
+        <div class="descent-content velocity-reactive">
+            <div class="identity-animated">
+                <p class="identity-line glitch-text" data-depth="1">Information Science Engineering</p>
+                <p class="identity-line glitch-text" data-depth="2">Global Academy of Technology</p>
+                <p class="identity-statement scan-line" data-depth="3">
+                    Building systems that endure.<br>
+                    Crafting interfaces that guide.<br>
+                    Solving problems through structure.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 3: SKILLS — MACHINE ACTIVATION -->
+    <section id="skills" class="section" data-section="skills">
+        <div class="skill-machine">
+            <h2 class="section-title-explosive">SKILL MATRIX</h2>
+            
+            <div class="skill-grid">
+                <div class="skill-node mouse-reactive" data-skill="C">
+                    <div class="skill-glow"></div>
+                    <div class="skill-particles"></div>
+                    <span class="skill-label pulse-constant">C</span>
+                </div>
+                <div class="skill-node mouse-reactive" data-skill="C++">
+                    <div class="skill-glow"></div>
+                    <div class="skill-particles"></div>
+                    <span class="skill-label pulse-constant">C++</span>
+                </div>
+                <div class="skill-node mouse-reactive" data-skill="Java">
+                    <div class="skill-glow"></div>
+                    <div class="skill-particles"></div>
+                    <span class="skill-label pulse-constant">Java</span>
+                </div>
+                <div class="skill-node mouse-reactive" data-skill="Python">
+                    <div class="skill-glow"></div>
+                    <div class="skill-particles"></div>
+                    <span class="skill-label pulse-constant">Python</span>
+                </div>
+                <div class="skill-node mouse-reactive" data-skill="HTML">
+                    <div class="skill-glow"></div>
+                    <div class="skill-particles"></div>
+                    <span class="skill-label pulse-constant">HTML</span>
+                </div>
+                <div class="skill-node mouse-reactive" data-skill="CSS">
+                    <div class="skill-glow"></div>
+                    <div class="skill-particles"></div>
+                    <span class="skill-label pulse-constant">CSS</span>
+                </div>
+                <div class="skill-node mouse-reactive" data-skill="JavaScript">
+                    <div class="skill-glow"></div>
+                    <div class="skill-particles"></div>
+                    <span class="skill-label pulse-constant">JavaScript</span>
+                </div>
+                <div class="skill-node mouse-reactive" data-skill="SQL">
+                    <div class="skill-glow"></div>
+                    <div class="skill-particles"></div>
+                    <span class="skill-label pulse-constant">SQL</span>
+                </div>
+                <div class="skill-node mouse-reactive" data-skill="MongoDB">
+                    <div class="skill-glow"></div>
+                    <div class="skill-particles"></div>
+                    <span class="skill-label pulse-constant">MongoDB</span>
+                </div>
+                <div class="skill-node mouse-reactive" data-skill="Git">
+                    <div class="skill-glow"></div>
+                    <div class="skill-particles"></div>
+                    <span class="skill-label pulse-constant">Git</span>
+                </div>
+                <div class="skill-node mouse-reactive" data-skill="GitHub">
+                    <div class="skill-glow"></div>
+                    <div class="skill-particles"></div>
+                    <span class="skill-label pulse-constant">GitHub</span>
+                </div>
+                <div class="skill-node mouse-reactive emerging" data-skill="React">
+                    <div class="skill-glow"></div>
+                    <div class="skill-particles"></div>
+                    <span class="skill-label pulse-constant">React <span class="learning-badge">LOADING</span></span>
+                </div>
+            </div>
+            
+            <div class="connection-lines" id="skill-connections"></div>
+        </div>
+    </section>
+
+    <!-- Section 4: PROJECTS — FULL ENVIRONMENT TRANSFORM -->
+    <section id="projects" class="section" data-section="projects">
+        <div class="project-environment">
+            <div class="environment-morph" id="env-morph"></div>
+            
+            <h2 class="section-title-explosive">PROJECT MATRIX</h2>
+            
+            <div class="project-trigger" data-project="shishucare">
+                <div class="project-card explosive-card">
+                    <div class="card-glow"></div>
+                    <h3 class="project-title glitch-text">ShishuCare</h3>
+                    <p class="project-subtitle">Vaccination Alert System</p>
+                    <button class="btn-expand pulse-aggressive">ENTER SYSTEM</button>
+                </div>
+            </div>
+            
+            <div class="project-detail-overlay" id="project-overlay" data-active="false">
+                <div class="detail-particles"></div>
+                <div class="detail-content">
+                    <button class="btn-close pulse-aggressive">✕ EXIT</button>
+                    <h3 class="project-title-large">ShishuCare</h3>
+                    <p class="project-subtitle-large">Vaccination Alert System</p>
+                    <div class="project-description-expanded">
+                        <p class="scan-line">A preventive healthcare platform ensuring timely vaccination for children.</p>
+                        <p class="scan-line">Built to reduce vaccine-preventable diseases through systematic reminders and tracking.</p>
+                    </div>
+                    <div class="project-stack-expanded">
+                        <span class="stack-item pulse-slow">Healthcare</span>
+                        <span class="stack-item pulse-slow">Alert System</span>
+                        <span class="stack-item pulse-slow">Preventive Care</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 5: EXPERIENCE — DATA STORM -->
+    <section id="experience" class="section" data-section="experience">
+        <div class="data-storm-bg"></div>
+        <div class="grid-lines-animated"></div>
+        
+        <h2 class="section-title-explosive">EXPERIENCE MATRIX</h2>
+        
+        <div class="timeline-storm">
+            <svg class="traveling-lines" id="exp-lines">
+                <path class="line-path line-1" d="M 0 100 Q 200 50 400 100 T 800 100" />
+                <path class="line-path line-2" d="M 0 200 Q 200 150 400 200 T 800 200" />
+            </svg>
+            
+            <div class="experience-node" data-order="1">
+                <div class="node-glow pulse-fast"></div>
+                <div class="node-content floating">
+                    <h4 class="exp-title glitch-text">Frontend Developer</h4>
+                    <p class="exp-org">Rehabilitation Exoskeleton Project</p>
+                    <p class="exp-location">NITK Surathkal</p>
+                    <p class="exp-description">Designed and developed user interfaces for medical rehabilitation technology.</p>
+                </div>
+            </div>
+            
+            <div class="experience-node" data-order="2">
+                <div class="node-glow pulse-fast"></div>
+                <div class="node-content floating">
+                    <h4 class="exp-title glitch-text">Web Designer & Co-Founder</h4>
+                    <p class="exp-org">La Empresa</p>
+                    <p class="exp-description">Led web design and brand identity for a boutique design studio.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 6: FINAL CORE — MAXIMUM FLEX -->
+    <section id="final-core" class="section" data-section="final-core">
+        <div class="maximum-lighting">
+            <div class="mega-light light-1"></div>
+            <div class="mega-light light-2"></div>
+            <div class="mega-light light-3"></div>
+        </div>
+        
+        <div class="core-content mouse-scroll-reactive">
+            <h2 class="section-title-mega">ACHIEVEMENTS</h2>
+            
+            <div class="achievements-storm">
+                <div class="achievement-node explosive-node">
+                    <span class="achievement-icon rotate-constant">◆</span>
+                    <h5 class="glitch-text">Hackathon Winner</h5>
+                </div>
+                <div class="achievement-node explosive-node">
+                    <span class="achievement-icon rotate-constant">◆</span>
+                    <h5 class="glitch-text">Best Student Award</h5>
+                </div>
+                <div class="achievement-node explosive-node">
+                    <span class="achievement-icon rotate-constant">◆</span>
+                    <h5 class="glitch-text">Oracle Cloud Certified</h5>
+                </div>
+                <div class="achievement-node explosive-node">
+                    <span class="achievement-icon rotate-constant">◆</span>
+                    <h5 class="glitch-text">AI Passport Certified</h5>
+                </div>
+                <div class="achievement-node explosive-node">
+                    <span class="achievement-icon rotate-constant">◆</span>
+                    <h5 class="glitch-text">Infosys Certified</h5>
+                </div>
+            </div>
+
+            <div class="contact-cta-mega">
+                <a href="assets/resume.pdf" class="btn-mega pulse-mega" download>
+                    <span class="btn-glow"></span>
+                    DOWNLOAD RESUME
+                </a>
+                <div class="contact-links-explosive">
+                    <a href="https://github.com/trilok-dotcom" target="_blank" rel="noopener noreferrer" class="contact-link-mega pulse-aggressive">
+                        <span class="link-glow"></span>
+                        GitHub
+                    </a>
+                    <a href="https://www.linkedin.com/in/trilok-n-70a429256/" target="_blank" rel="noopener noreferrer" class="contact-link-mega pulse-aggressive">
+                        <span class="link-glow"></span>
+                        LinkedIn
+                    </a>
+                </div>
+            </div>
+
+            <div class="closing-statement-explosive">
+                <p class="glitch-text-heavy">FORGED UNDER PRESSURE. BUILT TO LAST.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- GSAP and ScrollTrigger -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/Observer.min.js"></script>
+    <script src="particles.js"></script>
+    <script src="animations.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>

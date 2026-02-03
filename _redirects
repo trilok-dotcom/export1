@@ -1,0 +1,8 @@
+# Netlify Redirects
+# https://docs.netlify.com/routing/redirects/
+
+# Resume shortlink
+/resume    /assets/resume.pdf    200
+
+# 404 fallback
+/*    /index.html    404

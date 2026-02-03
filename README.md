@@ -158,7 +158,53 @@ http-server -p 8000
 
 ---
 
-## 🌐 Deployment (GitHub Pages)
+## 🌐 Deployment
+
+### **Option 1: Netlify (Recommended — Instant Deploy)**
+
+#### **Method A: Drag & Drop**
+1. Go to [Netlify Drop](https://app.netlify.com/drop)
+2. Drag the entire `trilok-consciousness` folder
+3. Get instant deployment with custom domain support
+4. **Done!** Your site is live at `https://random-name-123.netlify.app`
+
+#### **Method B: Git Integration (Auto-Deploy)**
+1. Push to GitHub (if not done already):
+   ```bash
+   git init
+   git add .
+   git commit -m "Forged under pressure"
+   git branch -M main
+   git remote add origin https://github.com/YOUR_USERNAME/YOUR_REPO.git
+   git push -u origin main
+   ```
+
+2. Deploy to Netlify:
+   - Go to [Netlify](https://app.netlify.com/)
+   - Click "Add new site" → "Import an existing project"
+   - Connect to GitHub → Select your repository
+   - **Build settings:**
+     - Build command: *(leave empty)*
+     - Publish directory: `.` *(root)*
+   - Click "Deploy site"
+
+3. **Auto-deploy enabled!** Every git push automatically updates your site.
+
+#### **Custom Domain (Optional):**
+- Netlify Dashboard → Domain settings → Add custom domain
+- Follow DNS instructions
+
+**Benefits:**
+✅ Instant global CDN  
+✅ Free SSL certificate  
+✅ Auto-deploy on git push  
+✅ Custom domain support  
+✅ Optimized caching (configured in `netlify.toml`)  
+✅ Security headers enabled  
+
+---
+
+### **Option 2: GitHub Pages**
 
 ```bash
 git init
@@ -175,6 +221,17 @@ git push -u origin main
 - Save
 
 **Your site:** `https://YOUR_USERNAME.github.io/YOUR_REPO/`
+
+---
+
+### **Option 3: Vercel**
+
+```bash
+npm i -g vercel
+vercel
+```
+
+Follow prompts → Instant deployment
 
 ---
 
@@ -272,10 +329,18 @@ trilok-consciousness/
 ├── main.js                 # System orchestrator
 ├── particles.js            # Canvas particle systems
 ├── animations.js           # GSAP scroll & interactive animations
+├── netlify.toml            # Netlify configuration (CDN, headers, redirects)
+├── _redirects              # Netlify redirect rules
 ├── assets/
 │   └── resume.pdf          # Downloadable resume
 └── README.md               # This file
 ```
+
+**Netlify Features Configured:**
+- ✅ Security headers (XSS protection, frame options, CSP)
+- ✅ Aggressive caching for static assets (1 year)
+- ✅ Resume shortlink: `/resume` → `/assets/resume.pdf`
+- ✅ 404 handling
 
 ---
 
@@ -392,5 +457,6 @@ Close immediately and do not use.
 **"FORGED UNDER PRESSURE. BUILT TO LAST."**
 
 🔥 **What the hell did you just open?** 🔥
-#   e x p o r t 1  
+#   e x p o r t 1 
+ 
  
